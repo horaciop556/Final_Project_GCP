@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>NoteX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>NoteX 📒</h1>
+
+    <!-- IMPORTANTE: todo el formulario va dentro de <form> -->
+    <form id="note-form">
+      <input type="text" id="title" placeholder="Title" required />
+      <textarea id="description" placeholder="Description" required></textarea>
+      <button type="submit">Save note</button>
+    </form>
+
+    <h2>Proyecto Final</h2>
+    <ul id="notes-list"></ul>
+
+    <script src="app.js?v=2"></script>
+  </body>
+</html>
